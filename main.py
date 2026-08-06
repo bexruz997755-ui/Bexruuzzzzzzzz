@@ -24,9 +24,9 @@ logging.basicConfig(
     datefmt="%H:%M:%S"
 )
 
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
-ADMIN_USERNAME = os.getenv("ADMIN_USERNAME", "admin")
+BOT_TOKEN = "8542404694:AAFYyXit0EZIYUnAcxq5kLxi_ksqV2Ww8oE"
+ADMIN_ID = 7825563654
+ADMIN_USERNAME = "Bexruzz"
 PREMIUM_DAYS = 30
 NOTIFY_BEFORE_DAYS = 3
 PAGE_SIZE = 10
